@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="João Ferreira — Desenvolvedor Full-Stack em Luanda">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0b10"/>
+      <stop offset="55%" stop-color="#16090c"/>
+      <stop offset="100%" stop-color="#2b070c">
+        <animate attributeName="stop-color" values="#2b070c;#3d0a12;#1a0b20;#2b070c" dur="12s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#ff4d5a"/>
+      <stop offset="60%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="term"><rect x="0" y="30" width="500" height="226"/></clipPath>
+    <clipPath id="frame"><rect width="1000" height="340" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
+      .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .cover{fill:#111318;animation:type 18s infinite both}
+      @keyframes type{0%{transform:translateX(0);animation-timing-function:steps(26,end)}7%{transform:translateX(470px)}88%{transform:translateX(470px);opacity:1}94%{opacity:0}95%{transform:translateX(0);opacity:0}100%{transform:translateX(0);opacity:1}}
+      .l1{animation-delay:.3s}.l2{animation-delay:1.6s}.l3{animation-delay:2.9s}.l4{animation-delay:4.2s}.l5{animation-delay:5.5s}.l6{animation-delay:6.8s}.l7{animation-delay:8.1s}.l8{animation-delay:9.4s}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .dot{animation:pulse 1.6s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+      .prod{opacity:0;animation:rot 18s infinite}
+      @keyframes rot{0%{opacity:0;transform:translateY(14px)}2%{opacity:1;transform:translateY(0)}14%{opacity:1;transform:translateY(0)}16.6%{opacity:0;transform:translateY(-14px)}100%{opacity:0}}
+      .p1{animation-delay:0s}.p2{animation-delay:3s}.p3{animation-delay:6s}.p4{animation-delay:9s}.p5{animation-delay:12s}.p6{animation-delay:15s}
+      .chip{animation:bob 4s ease-in-out infinite}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+      .c2{animation-delay:.5s}.c3{animation-delay:1s}.c4{animation-delay:1.5s}.c5{animation-delay:2s}
+      .scan{animation:scan 6s linear infinite}
+      @keyframes scan{0%{transform:translateY(-40px)}100%{transform:translateY(380px)}}
+      .bar{animation:grow 18s infinite both}
+      @keyframes grow{0%{transform:scaleX(0)}60%{transform:scaleX(1)}95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="340" fill="url(#bg)"/>
+    <rect width="1000" height="340" fill="url(#grid)"/>
+    <circle r="120" fill="#f91b28" opacity="0.35" filter="url(#blur)">
+      <animate attributeName="cx" values="820;700;860;820" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;180;260;60" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="90" fill="#7a1cf9" opacity="0.18" filter="url(#blur)">
+      <animate attributeName="cx" values="120;260;80;120" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="300;220;120;300" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <rect class="scan" x="0" y="0" width="1000" height="40" fill="#ffffff" opacity="0.025"/>
+
+    <!-- Terminal -->
+    <g transform="translate(36 42)">
+      <rect width="500" height="256" rx="12" fill="#111318" stroke="#2a2d36"/>
+      <rect width="500" height="30" rx="12" fill="#1a1d24"/>
+      <rect y="18" width="500" height="12" fill="#1a1d24"/>
+      <circle cx="18" cy="15" r="5.5" fill="#ff5f57"/><circle cx="36" cy="15" r="5.5" fill="#febc2e"/><circle cx="54" cy="15" r="5.5" fill="#28c840"/>
+      <text x="250" y="20" text-anchor="middle" class="mono" font-size="12" fill="#6b7080">joao@procenter: ~</text>
+
+      <g class="mono" font-size="14" clip-path="url(#term)">
+        <text x="18" y="60"><tspan fill="#f91b28">❯</tspan><tspan fill="#e6e6e6"> whoami</tspan></text>
+        <rect class="cover l1" x="14" y="46" width="476" height="20"/>
+        <text x="18" y="82" fill="#9aa0ac">João Ferreira · Luanda, Angola 🇦🇴</text>
+        <rect class="cover l2" x="14" y="68" width="476" height="20"/>
+
+        <text x="18" y="112"><tspan fill="#f91b28">❯</tspan><tspan fill="#e6e6e6"> cat stack.txt</tspan></text>
+        <rect class="cover l3" x="14" y="98" width="476" height="20"/>
+        <text x="18" y="134" fill="#9aa0ac">TypeScript · React · Next.js · Go · PHP · Postgres</text>
+        <rect class="cover l4" x="14" y="120" width="476" height="20"/>
+
+        <text x="18" y="164"><tspan fill="#f91b28">❯</tspan><tspan fill="#e6e6e6"> ls ~/produtos</tspan></text>
+        <rect class="cover l5" x="14" y="150" width="476" height="20"/>
+        <text x="18" y="186"><tspan fill="#ff6b75">ProCRM  ProChat  ProGest  ProfactERP</tspan></text>
+        <rect class="cover l6" x="14" y="172" width="476" height="20"/>
+
+        <text x="18" y="216"><tspan fill="#f91b28">❯</tspan><tspan fill="#e6e6e6"> status --producao</tspan></text>
+        <rect class="cover l7" x="14" y="202" width="476" height="20"/>
+        <text x="18" y="238"><tspan class="dot" fill="#28c840">●</tspan><tspan fill="#9aa0ac"> 6 sistemas no ar · 99% uptime</tspan><tspan class="cursor" fill="#e6e6e6"> ▋</tspan></text>
+        <rect class="cover l8" x="14" y="224" width="476" height="20"/>
+      </g>
+    </g>
+
+    <!-- Lado direito -->
+    <g transform="translate(580 0)">
+      <text x="0" y="96" class="sans" font-size="15" letter-spacing="4" fill="#ff6b75" font-weight="600">OLÁ, EU SOU O</text>
+      <text x="0" y="146" class="sans" font-size="48" font-weight="800" fill="url(#shine)" filter="url(#glow)">João Ferreira</text>
+      <text x="0" y="178" class="sans" font-size="19" fill="#c9ccd4">Desenvolvedor Full-Stack</text>
+      <rect class="bar" x="0" y="192" width="300" height="3" rx="1.5" fill="#f91b28" style="transform-origin:0 0"/>
+
+      <text x="0" y="232" class="sans" font-size="14" fill="#8a8f9c">a construir</text>
+      <g class="sans" font-size="26" font-weight="700" fill="#ffffff">
+        <text class="prod p1" x="86" y="234">ProCRM <tspan font-size="14" fill="#8a8f9c" font-weight="400">CRM + IA</tspan></text>
+        <text class="prod p2" x="86" y="234">ProChat <tspan font-size="14" fill="#8a8f9c" font-weight="400">WhatsApp + voz</tspan></text>
+        <text class="prod p3" x="86" y="234">ProGest <tspan font-size="14" fill="#8a8f9c" font-weight="400">ERP angolano</tspan></text>
+        <text class="prod p4" x="86" y="234">ProfactERP <tspan font-size="14" fill="#8a8f9c" font-weight="400">facturação</tspan></text>
+        <text class="prod p5" x="86" y="234">Facturação <tspan font-size="14" fill="#8a8f9c" font-weight="400">AGT · SAF-T</tspan></text>
+        <text class="prod p6" x="86" y="234">Academia <tspan font-size="14" fill="#8a8f9c" font-weight="400">cursos e salas</tspan></text>
+      </g>
+
+      <g class="mono" font-size="12">
+        <g class="chip"><rect x="0" y="262" width="78" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="39" y="279" text-anchor="middle" fill="#e6e6e6">Next.js</text></g>
+        <g class="chip c2"><rect x="86" y="262" width="52" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="112" y="279" text-anchor="middle" fill="#79d4fd">Go</text></g>
+        <g class="chip c3"><rect x="146" y="262" width="70" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="181" y="279" text-anchor="middle" fill="#61dafb">React</text></g>
+        <g class="chip c4"><rect x="224" y="262" width="84" height="26" rx="13" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="266" y="279" text-anchor="middle" fill="#8fb4ff">Postgres</text></g>
+        <g class="chip c5"><rect x="316" y="262" width="76" height="26" rx="13" fill="#f91b28" fill-opacity="0.18" stroke="#f91b28" stroke-opacity="0.5"/><text x="354" y="279" text-anchor="middle" fill="#ff8a92">IA 🤖</text></g>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="999" height="339" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>

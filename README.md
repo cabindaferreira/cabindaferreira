@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://github.com/cabindaferreira"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=900&color=F91B28&center=true&vCenter=true&width=720&height=60&lines=Ol%C3%A1%2C%20sou%20o%20Jo%C3%A3o%20Ferreira%20%F0%9F%91%8B;Desenvolvedor%20web%20e%20designer%20gr%C3%A1fico;ProCRM%20%C2%B7%20ProChat%20%C2%B7%20ProGest%20%C2%B7%20ProfactERP;Sistemas%20de%20gest%C3%A3o%20feitos%20em%20Luanda%20%F0%9F%87%A6%F0%9F%87%B4" alt="Olá, sou o João Ferreira" /></a>
+  <img src="assets/banner.svg" alt="João Ferreira — Desenvolvedor Full-Stack em Luanda" width="100%"/>
 </p>
 
 # Olá, sou o João Ferreira 👋
 
-Desenvolvedor web e designer gráfico em **Luanda, Angola**.
+Desenvolvedor web full-stack em **Luanda, Angola**.
 Crio sites, lojas online e sistemas de gestão para empresas, do design ao servidor.
 
 ### 🛠️ Tecnologias
@@ -17,7 +17,6 @@ Crio sites, lojas online e sistemas de gestão para empresas, do design ao servi
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Design gráfico](https://img.shields.io/badge/Design%20gr%C3%A1fico-f91b28?style=flat-square&logo=adobe&logoColor=white)
 
 ### 📌 Outros projetos
 
