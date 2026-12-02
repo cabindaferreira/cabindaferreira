@@ -43,4 +43,7 @@ Sistemas em produção. O código dos sistemas de gestão é fechado; os sites s
 
 ### 📫 Contacto
 
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B244%20940%20655%20440-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/244940655440)
+[![Email](https://img.shields.io/badge/Email-joferreira%40email.com-f91b28?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:joferreira@email.com)
+
 🌐 [zunga.ao](https://zunga.ao) · 📍 Luanda, Angola
