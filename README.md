@@ -15,7 +15,15 @@ Crio sites, lojas online e sistemas de gestão para empresas, do design ao servi
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Design gráfico](https://img.shields.io/badge/Design%20gr%C3%A1fico-f91b28?style=flat-square&logo=adobe&logoColor=white)
 
-### 📌 Projetos em destaque
+### ⭐ Destaques
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/cabindaferreira/procrm"><img src="https://raw.githubusercontent.com/cabindaferreira/procrm/main/docs/captura.png" alt="ProCRM"/></a><br/><b><a href="https://github.com/cabindaferreira/procrm">ProCRM</a></b><br/>CRM de vendas e atendimento por WhatsApp com agentes de IA, agenda de salas e campanhas Meta.</td><td width="50%" valign="top"><a href="https://github.com/cabindaferreira/prochat"><img src="https://raw.githubusercontent.com/cabindaferreira/prochat/main/docs/captura.png" alt="ProChat"/></a><br/><b><a href="https://github.com/cabindaferreira/prochat">ProChat</a></b><br/>Central de WhatsApp com chamadas de voz, filas e relatórios para Logística e Compras.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/cabindaferreira/progest"><img src="https://raw.githubusercontent.com/cabindaferreira/progest/main/docs/captura.png" alt="ProGest"/></a><br/><b><a href="https://github.com/cabindaferreira/progest">ProGest</a></b><br/>ERP angolano multiempresa: faturação AGT, stock, contabilidade e RH (IRT/INSS).</td><td width="50%" valign="top"><a href="https://github.com/cabindaferreira/procenter-facturacao"><img src="https://raw.githubusercontent.com/cabindaferreira/procenter-facturacao/main/docs/captura.png" alt="Procenter Facturação"/></a><br/><b><a href="https://github.com/cabindaferreira/procenter-facturacao">Procenter Facturação</a></b><br/>Gestão comercial e fiscal: facturas, stock, bancos, salários e contabilidade PGC.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/cabindaferreira/profacterp"><img src="https://raw.githubusercontent.com/cabindaferreira/profacterp/main/docs/captura.png" alt="ProfactERP"/></a><br/><b><a href="https://github.com/cabindaferreira/profacterp">ProfactERP</a></b><br/>Facturação e gestão comercial: clientes, facturas, orçamentos, pagamentos e impostos.</td><td width="50%" valign="top"><a href="https://github.com/cabindaferreira/academia-procenter-site"><img src="https://raw.githubusercontent.com/cabindaferreira/academia-procenter-site/main/docs/captura.png" alt="Site da Academia Procenter"/></a><br/><b><a href="https://github.com/cabindaferreira/academia-procenter-site">Site da Academia Procenter</a></b><br/>Cursos, eventos e reserva de salas em Luanda com pagamento por referência.</td></tr>
+</table>
+
+### 📌 Outros projetos
 
 | Projeto | O que é |
 |---|---|
